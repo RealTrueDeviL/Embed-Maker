@@ -11,6 +11,7 @@ A free Windows desktop application for creating and publishing professional-look
 Developed by **DeviliciouS Software**.
 
 [![Download for Windows](https://img.shields.io/badge/Download-Windows%20x64-7955d9?style=for-the-badge)](https://github.com/RealTrueDeviL/Embed-Maker-Releases/releases/latest)
+![Windows Downloads](https://img.shields.io/github/downloads/RealTrueDeviL/Embed-Maker-Releases/v1.0/Embed-Maker-Setup-1.0.exe?style=for-the-badge&label=Windows%20Downloads&color=0078D4&displayAssetName=false)
 
 [📖 User Guide](USER_GUIDE.md)
 
