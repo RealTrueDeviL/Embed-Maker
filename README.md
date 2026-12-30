@@ -112,13 +112,9 @@ Messages are published using the selected Discord webhook rather than your perso
 
 ## Updates
 
-Use the application's update option or run the official setup executable to check for a newer release.
+Use the application's update option or run the official installer to check for and install the latest version.
 
-The updater uses the official GitHub stable release, verifies its signed release manifest and checks the downloaded application against the expected hashes. Rollback protection helps prevent installation of an older release through the update mechanism.
-
-The current updater does not require monthly renewal or calendar-based manifest expiry.
-
-If you installed the superseded initial public build, download and run the [corrected 1.0 installer](https://github.com/RealTrueDeviL/Embed-Maker-Releases/releases/tag/v1.0) once to replace the original updater. Your existing data is retained.
+Your saved posts, templates, webhooks and settings are retained when updating.
 
 ## Local data and uninstallation
 
@@ -149,6 +145,16 @@ When reporting a problem, please include:
 - Relevant screenshots or error messages, with private information removed
 
 Never include webhook URLs, tokens or other credentials in a public issue.
+
+Support Development
+
+Embed Maker is completely free to download and use, with no subscriptions or paid features.
+
+If you enjoy using Embed Maker and would like to support its continued development, voluntary donations are always appreciated.
+
+[![Support Development](https://img.shields.io/badge/Support%20Development-PayPal-003087?style=for-the-badge&logo=paypal&logoColor=white)](https://paypal.me/truedevil)
+
+Donations are entirely optional and are not required to access any features or future updates.
 
 ## Publisher and licensing
 
